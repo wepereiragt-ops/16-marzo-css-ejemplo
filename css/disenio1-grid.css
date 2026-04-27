@@ -1,0 +1,46 @@
+.contenedor{
+    max-width: 1440px;
+    margin: auto;
+    display: grid;
+    grid-template-areas: 
+    "encabezado encabezado encabezado"
+    "menu contenido login"
+    "pie pie pie";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 350px 900px 50px;
+}
+header{
+    grid-area: encabezado;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    grid-area: menu;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    grid-area: contenido;
+    background-color: rgb(18, 254, 108);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login{
+    grid-area: login;
+    background-color: cadetblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer{
+    grid-area: pie;
+    background-color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

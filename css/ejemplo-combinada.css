@@ -1,0 +1,35 @@
+.contenedor{
+    display: grid;
+    grid-template-areas: 
+    "enc enc enc enc enc enc enc"
+    "nav nav nav nav nav nav nav"
+    "img1 img2 img3 img4 img5 img6 img7"
+    "cont cont cont cont cont log log"
+    "img8 img9 img10 img11 img12 img13 img14"
+    "pie pie pie pie pie pie pie";
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr; 
+    grid-template-rows: 25vh 15vh 50vh 100vh 50vh 10vh;
+}
+header{
+    grid-area: enc;
+    border: 1px solid black;
+}
+nav{
+    grid-area: nav;
+    border: 1px solid black;
+}
+main{
+    grid-area: cont;
+    border: 1px solid black;
+}
+aside{
+    grid-area: log;
+    border: 1px solid black;
+}
+footer{
+    grid-area: pie;
+    border: 1px solid black;
+}
+img{
+    border: 1px solid black;
+}

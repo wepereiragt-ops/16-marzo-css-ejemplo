@@ -1,0 +1,22 @@
+.contenedor{
+    max-width: 1200px;
+    margin: auto;
+}
+.contenedor-img1, .contenedor-img2{
+    display: grid;
+    grid-template-columns: repet(7, 1fr);
+    height: 50vh;
+}
+.contenedor-info{
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+}
+header{
+    height: 25vh;
+}
+nav{
+    height: 15vh;
+}
+footer{
+    height: 10vh;
+}
